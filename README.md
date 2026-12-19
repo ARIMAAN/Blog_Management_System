@@ -179,11 +179,11 @@ Collaborator drafts are queued as **Pending**; approval marks them **Approved** 
 
 | Workspace | Blogs |
 | --- | --- |
-| ![Workspace Page](Workspace.png) | ![Blogs Page](Blogs.png) |
+| ![Workspace Page](docs/screenshots/Workspace.png) | ![Blogs Page](docs/screenshots/Blogs.png) |
 
 | Blog Editor |
 | --- |
-| ![Blog Editor](Blog_Editor.png) |
+| ![Blog Editor](docs/screenshots/Blog_Editor.png) |
 
 ---
 
